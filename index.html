@@ -298,6 +298,7 @@ footer{background:var(--ink);color:#fff;padding-top:80px;padding-bottom:30px}
 .burger span:first-child{top:5px}.burger span:last-child{top:12px}
 header.mopen .burger span:first-child{top:8px;transform:rotate(45deg)}header.mopen .burger span:last-child{top:8px;transform:rotate(-45deg)}
 
+@media (min-width:561px) and (max-width:860px){.motto{top:18%!important}.hero .big{top:36%!important}}
 /* ---------- MOBILE ---------- */
 @media (max-width:860px){
   .burger{display:block;position:absolute;left:18px;top:22px}
@@ -312,7 +313,7 @@ header.mopen .burger span:first-child{top:8px;transform:rotate(45deg)}header.mop
   .bar{grid-template-columns:auto 1fr auto}.bar .logo{justify-self:center}
   .hero{height:auto;min-height:0;aspect-ratio:auto;padding:0}
   .hero-in{position:relative;height:86svh;min-height:600px}
-  .hero .ph{height:auto;width:150%;bottom:0}
+  .hero .ph{height:auto;width:min(150%,110vh);bottom:0}
   .hero .big{top:46%;width:92%}
   .motto{top:30%}
   .c-bl{display:none}
